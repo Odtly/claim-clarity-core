@@ -26,7 +26,8 @@ export default {
 				foreground: 'hsl(var(--foreground))',
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
-					foreground: 'hsl(var(--primary-foreground))'
+					foreground: 'hsl(var(--primary-foreground))',
+					hover: 'hsl(var(--primary-hover))'
 				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
@@ -52,6 +53,43 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				// Enterprise table colors
+				'table-header': 'hsl(var(--table-header))',
+				'table-row': 'hsl(var(--table-row))',
+				'table-row-hover': 'hsl(var(--table-row-hover))',
+				'table-row-selected': 'hsl(var(--table-row-selected))',
+				'table-border': 'hsl(var(--table-border))',
+				// Alert system colors
+				critical: {
+					DEFAULT: 'hsl(var(--critical))',
+					foreground: 'hsl(var(--critical-foreground))',
+					bg: 'hsl(var(--critical-bg))'
+				},
+				warning: {
+					DEFAULT: 'hsl(var(--warning))',
+					foreground: 'hsl(var(--warning-foreground))',
+					bg: 'hsl(var(--warning-bg))'
+				},
+				info: {
+					DEFAULT: 'hsl(var(--info))',
+					foreground: 'hsl(var(--info-foreground))',
+					bg: 'hsl(var(--info-bg))'
+				},
+				// Financial colors
+				success: {
+					DEFAULT: 'hsl(var(--success))',
+					foreground: 'hsl(var(--success-foreground))',
+					bg: 'hsl(var(--success-bg))'
+				},
+				rejected: {
+					DEFAULT: 'hsl(var(--rejected))',
+					bg: 'hsl(var(--rejected-bg))'
+				},
+				// Utilization colors
+				'utilization-low': 'hsl(var(--utilization-low))',
+				'utilization-medium': 'hsl(var(--utilization-medium))',
+				'utilization-high': 'hsl(var(--utilization-high))',
+				'utilization-bg': 'hsl(var(--utilization-bg))',
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
